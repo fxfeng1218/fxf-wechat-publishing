@@ -1,0 +1,11 @@
+.DS_Store
+*.swp
+*.tmp
+.env
+.env.*
+!.env.example
+publish.json
+comments.json
+comments.md
+.cover-scaled.tmp.png
+.illu-scaled.tmp.png
